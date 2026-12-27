@@ -5,6 +5,7 @@
 Curated resources for the x402 ecosystem: specs, repos, standards, and community. Contributions welcome via pull requests.
 
 ### Quick Links
+- [AgentPay](https://agentpay.help) — 72 pay-per-call APIs for agents (rug verdicts, insurance analysis, lead scoring, wallet risk, weather, gas data, geocoding, ENS) · x402 · USDC on Base · no API keys
 - [Website](https://www.x402.org/)
 - [Spec / Repo](https://github.com/x402-foundation/x402)
 - [Explorer](https://x402scan.com/)
